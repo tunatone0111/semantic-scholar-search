@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Semantic Scholar Paper Search",
+  "version": "1.0.0",
+  "description": "Extract academic paper titles and search Semantic Scholar",
+  "permissions": [
+    "activeTab",
+    "contextMenus",
+    "tabs",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://www.semanticscholar.org/*"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/title-parser.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png"
+  }
+}
+

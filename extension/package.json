@@ -1,0 +1,16 @@
+{
+  "name": "semantic-scholar-paper-search",
+  "version": "1.0.0",
+  "description": "Chrome extension to extract academic paper titles and search Semantic Scholar",
+  "scripts": {
+    "test": "node tests/title-parser.test.js"
+  },
+  "keywords": [
+    "chrome-extension",
+    "semantic-scholar",
+    "academic-papers"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
